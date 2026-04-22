@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syndic de copropriété à Lyon, Meyzieu et Bron | Agence Centrale</title>
+<meta name="description" content="L'Agence Centrale assure la gestion de votre copropriété à Lyon, Meyzieu et Bron depuis 50 ans. Syndic professionnel, réactif et de proximité. Demandez un devis gratuit.">
+<meta name="keywords" content="syndic copropriété Lyon, syndic Meyzieu, gestionnaire copropriété Bron, syndic professionnel Lyon">
+<link rel="canonical" href="https://www.agencecentrale.eu/syndic-copropriete">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --orange: #FA4616;
+    --beige: #FFFAF5;
+    --rose: #FFE0E7;
+    --bleu: #2B3882;
+    --jaune: #FFF500;
+    --dark: #111633;
+    --grey: #626576;
+    --white: #fff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--beige);
+    color: var(--dark);
+    line-height: 1.6;
+  }
+
+  /* ─── TOP BAR ─── */
+  .topbar {
+    background: var(--beige);
+    border-bottom: 1px solid #e8e2d9;
+    padding: 8px 60px;
+    display: flex;
+    gap: 32px;
+    font-size: 12px;
+    color: var(--grey);
+    align-items: center;
+  }
+  .topbar strong { color: var(--dark); }
+  .topbar span { display: flex; align-items: center; gap: 6px; }
+
+  /* ─── NAV ─── */
+  nav {
+    background: var(--white);
+    padding: 0 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    box-shadow: 0 1px 12px rgba(0,0,0,.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .logo { display: flex; align-items: center; gap: 10px; }
+  .logo-icon {
+    width: 40px; height: 40px;
+    background: var(--orange);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .logo-icon svg { width: 28px; height: 28px; fill: white; }
+  .logo-text { font-size: 11px; font-weight: 700; color: var(--orange); letter-spacing: .04em; }
+  .logo-text span { display: block; font-size: 18px; letter-spacing: -.01em; }
+  .nav-links { display: flex; gap: 28px; font-size: 13px; font-weight: 500; }
+  .nav-links a { text-decoration: none; color: var(--dark); display: flex; align-items: center; gap: 4px; }
+  .nav-links a.active { color: var(--orange); }
+  .nav-right { display: flex; gap: 12px; align-items: center; }
+  .btn-connect {
+    background: var(--dark); color: white;
+    border: none; padding: 9px 20px; border-radius: 30px;
+    font-size: 13px; font-weight: 600; cursor: pointer;
+    display: flex; align-items: center; gap: 6px;
+  }
+
+  /* ─── BREADCRUMB ─── */
+  .breadcrumb {
+    padding: 14px 60px;
+    font-size: 12px;
+    color: var(--grey);
+  }
+  .breadcrumb a { color: var(--grey); text-decoration: none; }
+  .breadcrumb span { color: var(--orange); }
+
+  /* ─── HERO SECTION ─── */
+  .hero {
+    background: var(--beige);
+    padding: 60px 60px 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    right: -80px; top: -60px;
+    width: 400px; height: 400px;
+    background: var(--rose);
+    border-radius: 50%;
+    opacity: .5;
+    z-index: 0;
+  }
+  .hero-content { position: relative; z-index: 1; }
+  .tag {
+    display: inline-block;
+    background: var(--jaune);
+    color: var(--dark);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 4px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--dark);
+    margin-bottom: 20px;
+  }
+  .hero h1 em { color: var(--orange); font-style: normal; }
+  .hero-intro {
+    font-size: 15px;
+    color: var(--grey);
+    line-height: 1.7;
+    margin-bottom: 32px;
+    max-width: 500px;
+  }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--orange); color: white;
+    border: none; padding: 14px 28px;
+    border-radius: 30px; font-size: 14px;
+    font-weight: 700; cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none; display: inline-flex;
+    align-items: center; gap: 8px;
+    transition: transform .2s, box-shadow .2s;
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(250,70,22,.3); }
+  .btn-outline {
+    background: transparent; color: var(--dark);
+    border: 2px solid var(--dark); padding: 12px 28px;
+    border-radius: 30px; font-size: 14px;
+    font-weight: 600; cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none; display: inline-flex;
+    align-items: center; gap: 8px;
+    transition: all .2s;
+  }
+  .btn-outline:hover { background: var(--dark); color: white; }
+  .hero-img {
+    position: relative; z-index: 1;
+    border-radius: 24px; overflow: hidden;
+    height: 420px;
+  }
+  .hero-img img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+  }
+  .hero-img-placeholder {
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, #e8d5c4 0%, #f4c5a0 50%, #fad0b8 100%);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    gap: 12px;
+    border-radius: 24px;
+  }
+  .hero-img-placeholder .photo-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 8px; width: 90%; height: 80%;
+  }
+  .photo-item {
+    background: rgba(255,255,255,.4);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 600;
+    color: var(--dark); text-align: center;
+    padding: 8px;
+  }
+
+  /* ─── STATS BAND ─── */
+  .stats-band {
+    background: var(--bleu);
+    margin: 50px 60px;
+    border-radius: 20px;
+    padding: 40px 60px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .stats-band::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 20 Q70 35 60 50 Q50 65 30 55 Q10 45 20 30 Q30 15 50 20Z' fill='rgba(255,255,255,0.03)'/%3E%3C/svg%3E");
+  }
+  .stat-item { position: relative; }
+  .stat-num {
+    font-size: 48px;
+    font-weight: 900;
+    color: white;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: rgba(255,255,255,.7);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+  }
+  .stat-divider {
+    width: 1px;
+    background: rgba(255,255,255,.2);
+    height: 60px;
+    align-self: center;
+  }
+
+  /* ─── SECTION GÉNÉRIQUE ─── */
+  section { padding: 80px 60px; }
+  .section-tag {
+    display: inline-block;
+    background: var(--jaune);
+    color: var(--dark);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+  }
+  .section-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--dark);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .section-title em { color: var(--orange); font-style: normal; }
+  .section-subtitle {
+    font-size: 15px;
+    color: var(--grey);
+    line-height: 1.7;
+    max-width: 600px;
+  }
+
+  /* ─── MISSION / NOTRE APPROCHE ─── */
+  .mission {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    padding: 80px 60px;
+  }
+  .mission-content {}
+  .mission-body {
+    font-size: 15px;
+    color: var(--grey);
+    line-height: 1.8;
+    margin: 20px 0 30px;
+  }
+  .mission-body p + p { margin-top: 14px; }
+  .mission-body strong { color: var(--dark); }
+  .mission-img {
+    border-radius: 24px;
+    overflow: hidden;
+    height: 460px;
+    position: relative;
+  }
+  .mission-img-placeholder {
+    width: 100%; height: 100%;
+    background: linear-gradient(160deg, var(--rose) 0%, #f9d0c0 100%);
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 16px;
+    border-radius: 24px;
+  }
+  .img-caption {
+    position: absolute;
+    bottom: 20px; left: 20px; right: 20px;
+    background: rgba(43,56,130,.9);
+    color: white;
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    backdrop-filter: blur(8px);
+  }
+
+  /* ─── ATOUTS GRID ─── */
+  .atouts-section { background: var(--beige); padding: 80px 60px; }
+  .atouts-header { margin-bottom: 50px; }
+  .atouts-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+  .atout-card {
+    background: white;
+    border-radius: 20px;
+    padding: 32px 24px;
+    border: 1px solid #f0ebe4;
+    transition: transform .2s, box-shadow .2s;
+  }
+  .atout-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,.08);
+  }
+  .atout-icon {
+    width: 52px; height: 52px;
+    background: var(--rose);
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 18px;
+  }
+  .atout-icon svg { width: 26px; height: 26px; }
+  .atout-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+  .atout-card p {
+    font-size: 13px;
+    color: var(--grey);
+    line-height: 1.6;
+  }
+
+  /* ─── POURQUOI CHOISIR ─── */
+  .pourquoi {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    padding: 80px 60px;
+    background: white;
+  }
+  .pourquoi-img {
+    border-radius: 24px;
+    overflow: hidden;
+    height: 500px;
+    position: relative;
+  }
+  .pourquoi-img-placeholder {
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, #2B3882 0%, #1a2560 100%);
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 14px; font-weight: 600;
+    border-radius: 24px;
+  }
+  .pourquoi-list { list-style: none; margin: 28px 0; }
+  .pourquoi-list li {
+    display: flex; gap: 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid #f0ebe4;
+  }
+  .pourquoi-list li:last-child { border-bottom: none; }
+  .check-icon {
+    width: 28px; height: 28px; min-width: 28px;
+    background: var(--orange);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin-top: 2px;
+  }
+  .check-icon::after { content: '✓'; color: white; font-size: 13px; font-weight: 700; }
+  .pourquoi-list li .li-text h4 {
+    font-size: 14px; font-weight: 700;
+    color: var(--dark); margin-bottom: 4px;
+  }
+  .pourquoi-list li .li-text p {
+    font-size: 13px; color: var(--grey); line-height: 1.5;
+  }
+
+  /* ─── ÉTAPES ─── */
+  .etapes { padding: 80px 60px; background: var(--beige); }
+  .etapes-header { text-align: center; max-width: 600px; margin: 0 auto 60px; }
+  .etapes-header .section-subtitle { margin: 0 auto; }
+  .etapes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    position: relative;
+  }
+  .etapes-grid::before {
+    content: '';
+    position: absolute;
+    top: 48px; left: 80px; right: 80px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--orange), var(--rose));
+    z-index: 0;
+  }
+  .etape-card {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  .etape-num {
+    width: 96px; height: 96px;
+    background: var(--orange);
+    border-radius: 50%;
+    font-size: 40px;
+    font-weight: 900;
+    color: white;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 20px;
+    border: 4px solid var(--beige);
+    box-shadow: 0 4px 16px rgba(250,70,22,.25);
+  }
+  .etape-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+  .etape-card p {
+    font-size: 13px;
+    color: var(--grey);
+    line-height: 1.6;
+  }
+  .etapes-cta {
+    text-align: center;
+    margin-top: 50px;
+  }
+
+  /* ─── FAQ ─── */
+  .faq { padding: 80px 60px; background: white; }
+  .faq-inner {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .faq-left .section-title { font-size: 28px; }
+  .faq-left p { font-size: 14px; color: var(--grey); line-height: 1.7; margin: 16px 0 28px; }
+  .faq-contact {
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .faq-contact a {
+    color: var(--orange); font-size: 14px; font-weight: 600;
+    text-decoration: none; display: flex; align-items: center; gap: 6px;
+  }
+  .faq-items { display: flex; flex-direction: column; gap: 2px; }
+  .faq-item {
+    border: 1px solid #f0ebe4;
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--beige);
+  }
+  .faq-q {
+    padding: 20px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  .faq-q::after {
+    content: '+';
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--orange);
+    flex-shrink: 0;
+  }
+  .faq-a {
+    padding: 0 24px 20px;
+    font-size: 13px;
+    color: var(--grey);
+    line-height: 1.7;
+  }
+  .faq-item.open .faq-q::after { content: '−'; }
+
+  /* ─── CHIFFRES ─── */
+  .chiffres {
+    background: var(--bleu);
+    padding: 80px 60px;
+    text-align: center;
+    color: white;
+  }
+  .chiffres .section-title { color: white; }
+  .chiffres-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-top: 50px;
+  }
+  .chiffre-item {}
+  .chiffre-num {
+    font-size: 64px;
+    font-weight: 900;
+    color: white;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .chiffre-unit {
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--jaune);
+  }
+  .chiffre-label {
+    font-size: 13px;
+    color: rgba(255,255,255,.7);
+    font-weight: 500;
+    line-height: 1.4;
+    max-width: 160px;
+    margin: 0 auto;
+  }
+
+  /* ─── AVIS ─── */
+  .avis { padding: 80px 60px; background: var(--beige); }
+  .avis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+  }
+  .os-logo {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 13px; color: var(--grey);
+  }
+  .os-badge {
+    width: 40px; height: 40px;
+    background: var(--dark);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 11px; font-weight: 700;
+  }
+  .avis-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .avis-card {
+    background: white;
+    border-radius: 16px;
+    padding: 28px 24px;
+    border: 1px solid #f0ebe4;
+  }
+  .stars { color: #f5a623; font-size: 16px; margin-bottom: 14px; }
+  .avis-text {
+    font-size: 13px;
+    color: var(--grey);
+    line-height: 1.6;
+    margin-bottom: 16px;
+    font-style: italic;
+  }
+  .avis-author {
+    font-size: 12px; font-weight: 700; color: var(--dark);
+  }
+  .avis-date { font-size: 11px; color: var(--grey); margin-top: 2px; }
+
+  /* ─── CTA DARK ─── */
+  .cta-dark {
+    margin: 0 60px 80px;
+    background: var(--dark);
+    border-radius: 24px;
+    padding: 60px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+  }
+  .cta-dark::after {
+    content: '';
+    position: absolute;
+    right: -60px; top: -60px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, var(--orange) 0%, transparent 70%);
+    opacity: .15;
+  }
+  .cta-dark h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: white;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .cta-dark h2 em { color: var(--jaune); font-style: normal; }
+  .cta-dark p {
+    font-size: 14px;
+    color: rgba(255,255,255,.7);
+    line-height: 1.7;
+    margin-bottom: 28px;
+  }
+  .cta-dark-img {
+    border-radius: 16px;
+    overflow: hidden;
+    height: 320px;
+    position: relative;
+    z-index: 1;
+  }
+  .cta-dark-img-placeholder {
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, #3d4f9a 0%, var(--orange) 100%);
+    opacity: .6;
+    border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 13px; font-weight: 600;
+  }
+
+  /* ─── CONTACT FORM ─── */
+  .contact { padding: 80px 60px; background: var(--rose); }
+  .contact-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .contact h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--dark);
+    line-height: 1.3;
+    margin-bottom: 14px;
+  }
+  .contact p {
+    font-size: 14px;
+    color: var(--grey);
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+  .contact a.link {
+    color: var(--bleu);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  .form-card {
+    background: white;
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: 0 4px 24px rgba(0,0,0,.06);
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-group { margin-bottom: 14px; }
+  .form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 6px;
+    letter-spacing: .02em;
+  }
+  .form-group input, .form-group textarea, .form-group select {
+    width: 100%;
+    border: 1.5px solid #e8e2d9;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--dark);
+    background: var(--beige);
+    outline: none;
+    transition: border-color .2s;
+  }
+  .form-group input:focus, .form-group textarea:focus {
+    border-color: var(--orange);
+  }
+  .form-group textarea { min-height: 110px; resize: vertical; }
+  .form-check {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 12px; color: var(--grey);
+    margin: 14px 0;
+  }
+  .form-check input { width: 16px; height: 16px; accent-color: var(--orange); }
+  .btn-submit {
+    width: 100%;
+    background: var(--dark); color: white;
+    border: none; padding: 15px;
+    border-radius: 30px; font-size: 14px;
+    font-weight: 700; cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    transition: background .2s;
+  }
+  .btn-submit:hover { background: var(--orange); }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--dark);
+    color: rgba(255,255,255,.7);
+    padding: 60px;
+  }
+  .footer-inner {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 40px;
+  }
+  .footer-logo .logo-text { color: var(--orange); }
+  .footer-logo .logo-text span { color: white; }
+  .footer-tagline {
+    font-size: 13px;
+    margin: 16px 0 20px;
+    line-height: 1.6;
+  }
+  .footer-contacts { display: flex; flex-direction: column; gap: 6px; font-size: 12px; }
+  .footer-col h4 {
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    letter-spacing: .02em;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 10px; }
+  .footer-col ul li a {
+    color: rgba(255,255,255,.6);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color .2s;
+  }
+  .footer-col ul li a:hover { color: var(--orange); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.1);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+  }
+  .social-links { display: flex; gap: 12px; }
+  .social-link {
+    width: 36px; height: 36px;
+    background: rgba(255,255,255,.1);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: white; text-decoration: none; font-size: 13px;
+    transition: background .2s;
+  }
+  .social-link:hover { background: var(--orange); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 1024px) {
+    .hero, .mission, .pourquoi, .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+    .atouts-grid, .chiffres-grid, .etapes-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-band { grid-template-columns: repeat(2, 1fr); padding: 40px; }
+    .footer-inner { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span>📞 <strong>Syndic et gestion locative :</strong> 04 72 45 19 19</span>
+  <span>📞 <strong>Transaction et location :</strong> 04 72 45 19 15</span>
+  <span>Standard disponible du lundi au vendredi de 10h à 12h et de 14h à 17h</span>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 40 40"><path d="M20 4C11.2 4 4 11.2 4 20v8h4v-8c0-6.6 5.4-12 12-12s12 5.4 12 12v8h4v-8c0-8.8-7.2-16-16-16z"/><circle cx="20" cy="26" r="5"/></svg>
+    </div>
+    <div class="logo-text">
+      AGENCE<span>CENTRALE</span>
+      <small style="font-size:9px;font-weight:500;color:var(--grey);letter-spacing:.06em">IMMOBILIER & SYNDIC</small>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="#" class="active">Syndic ▾</a>
+    <a href="#">Faire gérer ▾</a>
+    <a href="#">Louer ▾</a>
+    <a href="#">Acheter ▾</a>
+    <a href="#">Vendre ▾</a>
+    <a href="#">À propos ▾</a>
+    <a href="#">Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="btn-connect">👤 Se connecter</button>
+  </div>
+</nav>
+
+<!-- BREADCRUMB (SEO) -->
+<div class="breadcrumb">
+  <a href="#">Accueil</a> › <span>Syndic de copropriété</span>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <span class="tag">SYNDIC DE COPROPRIÉTÉ</span>
+    <h1>Syndic de copropriété à <em>Lyon</em> et alentours : gestion rigoureuse et proximité terrain</h1>
+    <p class="hero-intro">
+      Depuis plus de 50 ans, l'Agence Centrale accompagne les copropriétaires de Lyon, Meyzieu et Bron avec une gestion transparente, réactive et ancrée dans le territoire. Nous gérons actuellement plus de 200 copropriétés et 6 500 lots dans l'agglomération lyonnaise.
+    </p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn-primary">📋 Demander un devis syndic</a>
+      <a href="#etapes" class="btn-outline">Changer de syndic →</a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <div class="hero-img-placeholder">
+      <div class="photo-grid">
+        <div class="photo-item">🏢<br>Copropriété Lyon</div>
+        <div class="photo-item">🤝<br>Équipe dédiée</div>
+        <div class="photo-item">📊<br>Gestion transparente</div>
+        <div class="photo-item">📍<br>Proximité terrain</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS BAND -->
+<div class="stats-band">
+  <div class="stat-item">
+    <div class="stat-num">200</div>
+    <div class="stat-label">Copropriétés gérées</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">6 500</div>
+    <div class="stat-label">Lots en copropriété</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">8</div>
+    <div class="stat-label">Gestionnaires dédiés</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">48h</div>
+    <div class="stat-label">Délai de réponse garanti</div>
+  </div>
+</div>
+
+<!-- NOTRE MISSION -->
+<div class="mission">
+  <div class="mission-content">
+    <span class="section-tag">NOTRE APPROCHE</span>
+    <h2 class="section-title">Un syndic <em>engagé</em>, réactif et ancré dans votre territoire</h2>
+    <div class="mission-body">
+      <p>Chez l'Agence Centrale, nous considérons chaque copropriété comme un projet unique qui mérite une attention particulière. Notre approche repose sur trois piliers fondamentaux : <strong>la transparence financière</strong>, <strong>la réactivité opérationnelle</strong> et <strong>la proximité avec les copropriétaires</strong>.</p>
+      <p>Contrairement aux grands groupes nationaux, nos gestionnaires sont physiquement présents sur Lyon, Meyzieu et Bron. Ils connaissent les immeubles qu'ils gèrent, les entreprises locales de confiance et les spécificités réglementaires de chaque secteur. Cette implantation locale nous permet d'intervenir rapidement en cas d'urgence et de nouer des relations durables avec chaque conseil syndical.</p>
+      <p>Nous travaillons avec un portefeuille maîtrisé — chaque gestionnaire suit au maximum 45 copropriétés — pour garantir un suivi de qualité et une disponibilité réelle à chaque moment de votre vie en copropriété.</p>
+    </div>
+    <a href="#contact" class="btn-primary">Nous contacter</a>
+  </div>
+  <div class="mission-img">
+    <div class="mission-img-placeholder">
+      <span style="font-size:40px">🏘️</span>
+      <p style="font-size:13px;color:var(--grey);text-align:center;padding:0 30px">Photo de l'équipe syndic ou d'un immeuble géré par l'Agence Centrale</p>
+    </div>
+    <div class="img-caption">Notre équipe à votre service à Lyon, Meyzieu et Bron</div>
+  </div>
+</div>
+
+<!-- ATOUTS -->
+<section class="atouts-section">
+  <div class="atouts-header">
+    <span class="section-tag">NOS ATOUTS</span>
+    <h2 class="section-title">Nos atouts en tant que <em>syndic de copropriété</em></h2>
+    <p class="section-subtitle">Choisir l'Agence Centrale comme syndic, c'est opter pour une gestion rigoureuse, humaine et résolument tournée vers vos intérêts de copropriétaire.</p>
+  </div>
+  <div class="atouts-grid">
+    <div class="atout-card">
+      <div class="atout-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+      </div>
+      <h3>Réactivité garantie sous 48h</h3>
+      <p>Toute demande reçue par mail ou par téléphone fait l'objet d'un accusé de réception et d'une réponse dans les 48 heures ouvrées. Pour les urgences, un numéro dédié est disponible 7j/7.</p>
+    </div>
+    <div class="atout-card">
+      <div class="atout-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <h3>Transparence financière totale</h3>
+      <p>Accédez à l'ensemble des documents de votre copropriété via votre espace copropriétaire en ligne : comptabilité, procès-verbaux, contrats prestataires, carnets d'entretien à jour.</p>
+    </div>
+    <div class="atout-card">
+      <div class="atout-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <h3>Gestionnaire dédié et joignable</h3>
+      <p>Vous disposez d'un gestionnaire personnel qui connaît parfaitement votre immeuble. Il est joignable directement par email et téléphone, et vous rencontre lors de chaque assemblée générale.</p>
+    </div>
+    <div class="atout-card">
+      <div class="atout-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <h3>Expertise locale et réseau de confiance</h3>
+      <p>Trois agences à Lyon, Meyzieu et Bron, plus de 50 ans d'expérience locale. Nous travaillons avec un réseau d'artisans et prestataires locaux sélectionnés pour leur sérieux et leurs tarifs négociés.</p>
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI CHOISIR -->
+<div class="pourquoi">
+  <div class="pourquoi-img">
+    <div class="pourquoi-img-placeholder">
+      <span style="font-size:50px">🏆</span>
+    </div>
+  </div>
+  <div>
+    <span class="section-tag">POURQUOI NOUS CHOISIR</span>
+    <h2 class="section-title">Pourquoi choisir l'<em>Agence Centrale</em> comme syndic ?</h2>
+    <p style="font-size:14px;color:var(--grey);line-height:1.7;margin:16px 0 8px">
+      Nous savons que changer de syndic est une décision importante pour une copropriété. Voici ce qui nous différencie concrètement des grands groupes nationaux.
+    </p>
+    <ul class="pourquoi-list">
+      <li>
+        <div class="check-icon"></div>
+        <div class="li-text">
+          <h4>Un portefeuille géré volontairement limité</h4>
+          <p>Chaque gestionnaire suit maximum 45 copropriétés, contre 80 à 120 dans les grands réseaux. Cette limite garantit une disponibilité réelle et un suivi personnalisé de qualité.</p>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div class="li-text">
+          <h4>Des assemblées générales organisées et documentées</h4>
+          <p>Nos AG sont préparées avec rigueur : convocations dans les délais légaux, résolutions claires, procès-verbaux envoyés dans les 15 jours, accès en ligne garanti.</p>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div class="li-text">
+          <h4>Un suivi des travaux de A à Z</h4>
+          <p>Appel d'offres, sélection des entreprises, suivi de chantier, réception des travaux, gestion du Fonds Travaux — nous gérons l'intégralité des projets de votre immeuble.</p>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div class="li-text">
+          <h4>Certifié et assuré, carte professionnelle à jour</h4>
+          <p>L'Agence Centrale détient la carte professionnelle de syndic (CPI), une assurance RCP dédiée et adhère à une Caisse de garantie financière conforme à la loi Hoguet.</p>
+        </div>
+      </li>
+    </ul>
+    <a href="#contact" class="btn-primary">Demander un devis gratuit →</a>
+  </div>
+</div>
+
+<!-- ÉTAPES CHANGER DE SYNDIC -->
+<section class="etapes" id="etapes">
+  <div class="etapes-header">
+    <span class="section-tag">COMMENT CHANGER DE SYNDIC</span>
+    <h2 class="section-title">Les 4 étapes <em>clés</em> pour changer de syndic</h2>
+    <p class="section-subtitle">Changer de syndic est plus simple qu'il n'y paraît. Nous vous accompagnons à chaque étape pour rendre la transition fluide et sans stress.</p>
+  </div>
+  <div class="etapes-grid">
+    <div class="etape-card">
+      <div class="etape-num">1</div>
+      <h3>Prise de contact et visite de l'immeuble</h3>
+      <p>Un gestionnaire de l'Agence Centrale visite votre immeuble, analyse vos charges et étudie vos besoins spécifiques avant de vous remettre un devis personnalisé et gratuit.</p>
+    </div>
+    <div class="etape-card">
+      <div class="etape-num">2</div>
+      <h3>Inscription à l'ordre du jour de l'AG</h3>
+      <p>Le conseil syndical inscrit la résolution de changement de syndic à l'ordre du jour de la prochaine assemblée générale. Nous vous fournissons tous les documents nécessaires.</p>
+    </div>
+    <div class="etape-card">
+      <div class="etape-num">3</div>
+      <h3>Vote en assemblée générale</h3>
+      <p>Le changement de syndic est voté à la majorité absolue (article 25 de la loi du 10 juillet 1965). Notre gestionnaire peut assister à l'AG pour répondre aux questions des copropriétaires.</p>
+    </div>
+    <div class="etape-card">
+      <div class="etape-num">4</div>
+      <h3>Reprise du dossier et transition fluide</h3>
+      <p>Dès la prise d'effet du mandat, nous assurons la reprise complète des archives, de la comptabilité et des contrats en cours. La transition est totalement transparente pour les copropriétaires.</p>
+    </div>
+  </div>
+  <div class="etapes-cta">
+    <a href="#contact" class="btn-primary">📋 Commencer ma demande de devis</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="faq-inner">
+    <div class="faq-left">
+      <span class="section-tag">FAQ</span>
+      <h2 class="section-title">Un expert à vos <em>questions</em> !</h2>
+      <p>Vous avez des questions sur le fonctionnement d'un syndic, vos droits de copropriétaire ou les démarches pour changer de gestionnaire ? Nos experts vous répondent.</p>
+      <div class="faq-contact">
+        <a href="tel:0472451919">📞 04 72 45 19 19</a>
+        <a href="mailto:syndic@agencecentrale.eu">✉️ syndic@agencecentrale.eu</a>
+      </div>
+    </div>
+    <div class="faq-items">
+      <div class="faq-item open">
+        <div class="faq-q">Qu'est-ce qu'un syndic de copropriété et quel est son rôle ?</div>
+        <div class="faq-a">Le syndic de copropriété est le mandataire légal du syndicat des copropriétaires. Il est chargé d'administrer l'immeuble, d'exécuter les décisions de l'assemblée générale, de gérer les finances de la copropriété (appels de charges, paiement des prestataires), d'entretenir les parties communes et de représenter le syndicat en justice si nécessaire. Son mandat est renouvelé par vote en AG.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Comment se déroule un changement de syndic ?</div>
+        <div class="faq-a">Pour changer de syndic, le conseil syndical doit inscrire la mise en concurrence et le vote d'un nouveau contrat de syndic à l'ordre du jour de l'assemblée générale. Le changement est voté à la majorité de l'article 25. Dès la fin du mandat de l'ancien syndic, le nouveau syndic reprend l'intégralité des archives et de la gestion.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Quels documents le syndic doit-il me fournir en tant que copropriétaire ?</div>
+        <div class="faq-a">Le syndic est tenu de vous donner accès aux procès-verbaux d'assemblée générale, aux comptes annuels de la copropriété, au carnet d'entretien de l'immeuble, au règlement de copropriété, aux contrats des prestataires et à l'état daté en cas de vente de votre lot. Avec l'Agence Centrale, tous ces documents sont accessibles 24h/24 sur votre espace en ligne.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Combien coûte un syndic professionnel comme l'Agence Centrale ?</div>
+        <div class="faq-a">Les honoraires du syndic comprennent un forfait annuel de gestion courante et des prestations particulières (suivi de travaux, contentieux, etc.) facturées à part. Le coût varie selon la taille de la copropriété et sa complexité. Nous réalisons systématiquement un devis sur mesure après visite de votre immeuble. Nos tarifs sont compétitifs grâce à notre implantation locale et notre réseau de prestataires négociés.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Comment se tient une assemblée générale de copropriété ?</div>
+        <div class="faq-a">L'assemblée générale doit être convoquée au moins 21 jours avant sa tenue, avec l'ordre du jour complet et les documents justificatifs. Elle se tient généralement une fois par an. Les résolutions sont votées selon différentes majorités (articles 24, 25, 26 de la loi du 10 juillet 1965) selon leur importance. Le procès-verbal est ensuite envoyé à tous les copropriétaires dans les 15 jours suivant la réunion.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHIFFRES -->
+<section class="chiffres">
+  <span class="section-tag" style="background:var(--jaune);color:var(--dark)">LE SYNDIC EN QUELQUES CHIFFRES</span>
+  <h2 class="section-title" style="color:white;margin-top:14px">L'Agence Centrale, un syndic <em style="color:var(--jaune)">de référence</em> à Lyon</h2>
+  <div class="chiffres-grid">
+    <div class="chiffre-item">
+      <div class="chiffre-num">200<span class="chiffre-unit">+</span></div>
+      <div class="chiffre-label">Copropriétés gérées dans l'agglomération lyonnaise</div>
+    </div>
+    <div class="chiffre-item">
+      <div class="chiffre-num">6<span class="chiffre-unit">500</span></div>
+      <div class="chiffre-label">Lots en copropriété sous notre gestion</div>
+    </div>
+    <div class="chiffre-item">
+      <div class="chiffre-num">8<span class="chiffre-unit"></span></div>
+      <div class="chiffre-label">Gestionnaires dédiés, chacun joignable directement</div>
+    </div>
+    <div class="chiffre-item">
+      <div class="chiffre-num">48<span class="chiffre-unit">h</span></div>
+      <div class="chiffre-label">Délai de réponse garanti à toute demande</div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section class="avis">
+  <div class="avis-header">
+    <div>
+      <span class="section-tag">AVIS CLIENTS</span>
+      <h2 class="section-title">Vous en parlez <em>mieux que nous</em></h2>
+    </div>
+    <div class="os-logo">
+      <div class="os-badge">OS</div>
+      <div>
+        <div style="font-weight:700;color:var(--dark);font-size:13px">Opinion System</div>
+        <div>Avis validés et contrôlés</div>
+      </div>
+    </div>
+  </div>
+  <div class="avis-grid">
+    <div class="avis-card">
+      <div class="stars">★★★★★</div>
+      <p class="avis-text">« Très bon accueil et accompagnement. Réactivité, efficacité et compétence de tous les professionnels de l'agence. Notre immeuble est géré avec soin depuis maintenant 3 ans. »</p>
+      <div class="avis-author">Catherine P.</div>
+      <div class="avis-date">17/09/2025 — Copropriétaire à Meyzieu</div>
+    </div>
+    <div class="avis-card">
+      <div class="stars">★★★★★</div>
+      <p class="avis-text">« Excellent syndic ! Très professionnel, réactif et disponible. Les assemblées générales sont bien organisées, les comptes sont clairs et notre gestionnaire répond toujours rapidement. »</p>
+      <div class="avis-author">Marc D.</div>
+      <div class="avis-date">03/10/2025 — Copropriétaire à Lyon 7e</div>
+    </div>
+    <div class="avis-card">
+      <div class="stars">★★★★★</div>
+      <p class="avis-text">« Après des années avec un grand groupe national peu réactif, le changement vers l'Agence Centrale a été une vraie bouffée d'air frais. Un syndic humain, de proximité et efficace. »</p>
+      <div class="avis-author">Isabelle R.</div>
+      <div class="avis-date">21/09/2025 — Présidente de CS à Bron</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA DARK -->
+<div class="cta-dark">
+  <div>
+    <h2>Un syndic <em>responsable</em>, humain et engagé</h2>
+    <p>L'Agence Centrale s'engage à gérer votre copropriété comme si elle était la nôtre : avec rigueur sur les finances, réactivité en cas d'urgence et respect de chaque copropriétaire. Rejoignez les 200+ copropriétés qui nous font confiance à Lyon, Meyzieu et Bron.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <a href="#contact" class="btn-primary" style="background:var(--orange)">Demander un devis gratuit</a>
+      <a href="#etapes" class="btn-outline" style="border-color:rgba(255,255,255,.4);color:white">Voir comment ça marche</a>
+    </div>
+  </div>
+  <div class="cta-dark-img">
+    <div class="cta-dark-img-placeholder">
+      <span>📸 Photo équipe Agence Centrale</span>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT FORM -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div>
+      <span class="section-tag">CONTACT</span>
+      <h2>Envie de nous confier votre espace ?</h2>
+      <p>Votre copropriété mérite un syndic sérieux, proche et disponible. Remplissez le formulaire ci-contre ou appelez-nous directement pour discuter de vos besoins. Nous vous répondrons sous 48h avec une proposition sur mesure.</p>
+      <p><strong>Syndic & gestion locative :</strong><br>📞 <a href="tel:0472451919" class="link">04 72 45 19 19</a></p>
+      <p style="margin-top:12px"><a href="#" class="link">Voir nos coordonnées d'agents →</a></p>
+    </div>
+    <div class="form-card">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Prénom *</label>
+          <input type="text" placeholder="Votre prénom">
+        </div>
+        <div class="form-group">
+          <label>Nom *</label>
+          <input type="text" placeholder="Votre nom">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" placeholder="votre@email.fr">
+      </div>
+      <div class="form-group">
+        <label>Téléphone</label>
+        <input type="tel" placeholder="06 XX XX XX XX">
+      </div>
+      <div class="form-group">
+        <label>Type de demande</label>
+        <select>
+          <option>Demande de devis syndic</option>
+          <option>Changer de syndic</option>
+          <option>Question sur la gestion</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Votre message *</label>
+        <textarea placeholder="Décrivez votre copropriété et votre demande (nombre de lots, localisation, problématique actuelle...)"></textarea>
+      </div>
+      <div class="form-check">
+        <input type="checkbox" id="rappel">
+        <label for="rappel">Je souhaite être rappelé(e)</label>
+      </div>
+      <button class="btn-submit">Envoyer ma demande</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" width="28" height="28"><path d="M20 4C11.2 4 4 11.2 4 20v8h4v-8c0-6.6 5.4-12 12-12s12 5.4 12 12v8h4v-8c0-8.8-7.2-16-16-16z" fill="white"/><circle cx="20" cy="26" r="5" fill="white"/></svg>
+        </div>
+        <div class="logo-text">
+          AGENCE<span style="color:white">CENTRALE</span>
+        </div>
+      </div>
+      <p class="footer-tagline">Syndic de copropriété, gestion locative et transactions immobilières à Lyon, Meyzieu et Bron depuis 1971.</p>
+      <div class="footer-contacts">
+        <span>📞 Syndic : 04 72 45 19 19</span>
+        <span>📞 Transaction : 04 72 45 19 15</span>
+        <span>✉️ contact@agencecentrale.eu</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Agence Centrale</h4>
+      <ul>
+        <li><a href="#">Nous découvrir</a></li>
+        <li><a href="#">Actualités</a></li>
+        <li><a href="#">Recrutement</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Nos services</h4>
+      <ul>
+        <li><a href="#">Syndic de copropriété</a></li>
+        <li><a href="#">Gestion locative</a></li>
+        <li><a href="#">Biens à louer</a></li>
+        <li><a href="#">Estimation de biens</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Infos pratiques</h4>
+      <ul>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Trouver une agence</a></li>
+        <li><a href="#">Honoraires syndic.pdf</a></li>
+        <li><a href="#">Mentions légales</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Agence Centrale SAS — Tous droits réservés</span>
+    <div class="social-links">
+      <a href="#" class="social-link">in</a>
+      <a href="#" class="social-link">ig</a>
+      <a href="#" class="social-link">fb</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+</script>
+</body>
+</html>
